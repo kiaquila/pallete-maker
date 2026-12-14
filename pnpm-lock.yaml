@@ -18,11 +18,11 @@ importers:
         specifier: ^4.3.5
         version: 4.3.5
       html-validate:
-        specifier: ^11.24.0
-        version: 11.24.0
+        specifier: ^11.27.0
+        version: 11.27.0
       prettier:
-        specifier: ^3.10.1
-        version: 3.10.1
+        specifier: ^3.10.2
+        version: 3.10.2
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -249,8 +249,8 @@ packages:
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
-  html-validate@11.24.0:
-    resolution: {integrity: sha512-OAdgka78wihYVBY1+KwVDjufbywJLRceF9FOv+PPf1TB9W2KdVDUe/k3fIxr2fWVUcHWvt3MctajjsoH4SEkzw==}
+  html-validate@11.27.0:
+    resolution: {integrity: sha512-8kFz2rH71q58mnoRgcTq8cKYniGX0q14JuZMJunUMiTSmkWL7zMmTFBK7DRBIZgGGNF1h6bJzlumRyCjinnHEw==}
     engines: {node: ^22.22.0 || >= 24.8.0}
     hasBin: true
     peerDependencies:
@@ -385,8 +385,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -591,7 +591,7 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  html-validate@11.24.0:
+  html-validate@11.27.0:
     dependencies:
       '@html-validate/stylish': 6.1.0
       '@sidvind/better-ajv-errors': 7.0.0(ajv@8.20.0)
@@ -675,7 +675,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   prompts@2.4.2:
     dependencies:
