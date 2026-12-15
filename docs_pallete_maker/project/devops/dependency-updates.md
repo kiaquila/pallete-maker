@@ -52,3 +52,5 @@ validated by the repository's required checks before merge.
 | #68 | Claude Code Action    | 1.0.276 → 1.0.286 | Inactive Claude workflow runtime   |
 | #69 | Claude Code Action    | 1.0.286 → 1.0.290 | Inactive Claude workflow runtime   |
 | #70 | html-validate         | 11.21.1 → 11.24.0 | Development HTML validation tool   |
+| #71 | actions/setup-node    | 7.1.0 → 7.2.0     | GitHub Actions Node.js setup       |
+| #71 | Claude Code Action    | 1.0.290 → 1.0.296 | Inactive Claude workflow runtime   |
