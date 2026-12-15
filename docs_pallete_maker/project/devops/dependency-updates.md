@@ -54,3 +54,5 @@ validated by the repository's required checks before merge.
 | #70 | html-validate         | 11.21.1 → 11.24.0 | Development HTML validation tool   |
 | #71 | actions/setup-node    | 7.1.0 → 7.2.0     | GitHub Actions Node.js setup       |
 | #71 | Claude Code Action    | 1.0.290 → 1.0.296 | Inactive Claude workflow runtime   |
+| #72 | html-validate         | 11.24.0 → 11.27.0 | Development HTML validation tool   |
+| #72 | Prettier              | 3.10.1 → 3.10.2   | Formatting checks across repo      |
