@@ -56,3 +56,4 @@ validated by the repository's required checks before merge.
 | #71 | Claude Code Action    | 1.0.290 → 1.0.296 | Inactive Claude workflow runtime   |
 | #72 | html-validate         | 11.24.0 → 11.27.0 | Development HTML validation tool   |
 | #72 | Prettier              | 3.10.1 → 3.10.2   | Formatting checks across repo      |
+| #73 | Claude Code Action    | 1.0.296 → 1.0.298 | Inactive Claude workflow runtime   |
